@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TURNER CLIENT — Official</title>
+<style>
+:root{--bg:#08060e;--panel:#120d1d;--panel2:#1b1228;--line:#38244d;--purple:#a855f7;--violet:#c084fc;--text:#f6efff;--muted:#b5a4c8;--green:#80e6b0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#28113e 0,transparent 36%),radial-gradient(ellipse at 5% 45%,#170d27 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,Segoe UI,sans-serif}
+button,a{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:#090610d9;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff12}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.12em}.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#e0b5ff,#7c2be8);color:#170923;font-weight:1000;font-size:22px;box-shadow:0 0 28px #a855f766}.brand span{color:var(--violet)}nav{display:flex;gap:22px;color:var(--muted);font-size:13px}nav a:hover{color:white}.btn{border:1px solid #a855f7;color:white;background:linear-gradient(135deg,#a855f7,#7024c8);padding:12px 18px;border-radius:12px;font-weight:800;box-shadow:0 8px 28px #8b35ff30;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.13)}.btn.ghost{background:#ffffff08;border-color:#ffffff24;box-shadow:none}.mobile{display:none}
+.hero{padding:86px 0 70px;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}.eyebrow{color:#d8b4fe;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:900}.hero h1{font-size:clamp(46px,7vw,82px);line-height:.98;letter-spacing:-.06em;margin:18px 0}.grad{background:linear-gradient(100deg,#fff,#d8b4fe 45%,#9d4edd);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:570px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.micro{font-size:12px;color:#8f7da3;margin-top:18px}.mock{border:1px solid #70419b80;background:linear-gradient(145deg,#1e1230,#0e0a16 70%);border-radius:24px;padding:18px;box-shadow:0 30px 100px #8b35ff25;transform:perspective(900px) rotateY(-5deg)}.mocktop{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:#a855f7}.status{font-size:10px;color:var(--green);border:1px solid #80e6b055;padding:4px 8px;border-radius:99px}.mockgrid{display:grid;grid-template-columns:120px 1fr;gap:12px}.side,.preview{background:#0b0811;border:1px solid #ffffff12;border-radius:14px;padding:12px}.side div{padding:8px;color:#a995bd;font-size:11px;border-radius:7px}.side div.active{background:#58268a;color:white}.preview h3{font-size:12px;margin:2px 0 12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:#21142f;border-radius:9px;padding:10px}.stat small{display:block;color:#a995bd;font-size:9px}.stat b{font-size:19px}.module{display:flex;justify-content:space-between;padding:9px 10px;margin-top:7px;background:#1b1228;border-radius:8px;font-size:10px}.on{color:var(--green)}
+section{padding:72px 0}.section-head{max-width:680px;margin-bottom:30px}.section-head h2{font-size:clamp(30px,4vw,48px);line-height:1.05;margin:10px 0}.section-head p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#171020,#0e0a15);border:1px solid #ffffff14;border-radius:18px;padding:22px;transition:.2s}.card:hover{border-color:#a855f777;transform:translateY(-3px)}.ico{width:40px;height:40px;border-radius:12px;background:#8b35ff20;border:1px solid #a855f744;display:grid;place-items:center;color:#d8b4fe;font-size:19px}.card h3{margin:14px 0 5px}.card p{color:var(--muted);font-size:13px;margin:0}.feature-layout{display:grid;grid-template-columns:260px 1fr;gap:18px}.tabs{display:flex;flex-direction:column;gap:7px}.tab{border:1px solid #ffffff14;background:#110c19;color:var(--muted);padding:12px 14px;text-align:left;border-radius:10px}.tab.active,.tab:hover{color:white;border-color:#a855f7;background:#28143b}.feature-panel{background:#120d1d;border:1px solid #ffffff16;border-radius:18px;padding:22px}.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.feature-item{padding:12px;background:#1c1428;border:1px solid #ffffff0d;border-radius:10px;font-size:13px}.feature-item:before{content:"✦";color:#c084fc;margin-right:9px}.note{font-size:12px;color:#9886a9;margin-top:16px}
+.why{background:linear-gradient(120deg,#1b1030aa,#0b0711aa);border-top:1px solid #ffffff10;border-bottom:1px solid #ffffff10}.price{position:relative}.price .amount{font-size:30px;font-weight:900;margin:14px 0 4px}.price small{color:var(--muted)}.price ul{padding-left:18px;color:var(--muted);font-size:13px;min-height:90px}.popular{border-color:#a855f7;box-shadow:0 0 40px #8b35ff1b}.ribbon{position:absolute;right:15px;top:15px;color:#e9d5ff;background:#8b35ff33;padding:5px 9px;border-radius:99px;font-size:10px;font-weight:900}.faq{display:grid;grid-template-columns:1fr 1fr;gap:10px}.faq details{background:#130d1e;border:1px solid #ffffff14;border-radius:12px;padding:16px}.faq summary{cursor:pointer;font-weight:700}.faq p{color:var(--muted);font-size:13px}
+footer{border-top:1px solid #ffffff12;padding:35px 0;color:#8f7da3;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.modal{display:none;position:fixed;inset:0;background:#05030bdc;backdrop-filter:blur(10px);z-index:50;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.dialog{width:min(440px,100%);background:#160e22;border:1px solid #a855f766;border-radius:20px;padding:25px;box-shadow:0 20px 90px #000}.dialog h2{margin-top:0}.dialog input{width:100%;padding:13px;margin:6px 0;background:#0b0811;border:1px solid #ffffff20;border-radius:10px;color:white}.close{float:right;background:none;border:0;color:#b9a7ca;font-size:22px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#271638;border:1px solid #a855f7;color:white;padding:12px 18px;border-radius:12px;z-index:60;display:none;max-width:90%;text-align:center}.toast.show{display:block}
+@media(max-width:850px){nav{display:none}.mobile{display:inline-flex}.hero{grid-template-columns:1fr;padding-top:55px;gap:30px}.mock{transform:none}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{padding:0 16px}.nav{height:66px}.nav>.btn{padding:9px 12px;font-size:12px}.hero{padding:48px 0}.mockgrid{grid-template-columns:90px 1fr}.side div{font-size:9px;padding:7px 4px}.grid{grid-template-columns:1fr}.feature-layout{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:repeat(2,1fr)}.feature-list{grid-template-columns:1fr}.faq{grid-template-columns:1fr}section{padding:54px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span class="logo">T</span><span style="color:white">TURNER <span>CLIENT</span></span></a>
+<nav><a href="#features">Функции</a><a href="#why">Преимущества</a><a href="#licenses">Лицензии</a><a href="#faq">FAQ</a></nav>
+<button class="btn" onclick="openModal('login')">Личный кабинет</button>
+</div></header>
+<main id="top">
+<div class="wrap hero">
+<div><div class="eyebrow">Next generation Minecraft client</div><h1>PLAY YOUR WAY.<br><span class="grad">OWN YOUR STYLE.</span></h1>
+<p>TURNER CLIENT — единая экосистема игровых инструментов, гибкого интерфейса и персональных настроек. Собери клиент под себя.</p>
+<div class="actions"><a class="btn" href="#features">Изучить функции ↗</a><a class="btn ghost" href="#licenses">Выбрать лицензию</a></div>
+<div class="micro">CUSTOM HUD · PERSONALIZATION · LICENSE SYSTEM</div></div>
+<div class="mock"><div class="mocktop"><b>◈ TURNER / CLIENT</b><span class="status">● INTERFACE PREVIEW</span></div><div class="mockgrid"><div class="side"><div class="active">Overview</div><div>Visuals</div><div>HUD Editor</div><div>Profiles</div><div>Settings</div></div><div class="preview"><h3>PERFORMANCE PANEL</h3><div class="stats"><div class="stat"><small>FPS</small><b>240</b></div><div class="stat"><small>PING</small><b>32</b></div><div class="stat"><small>MODULES</small><b>18</b></div></div><div class="module">Keystrokes <b class="on">ON</b></div><div class="module">Armor HUD <b class="on">ON</b></div><div class="module">Coordinates <b class="on">ON</b></div><div class="module">Custom Theme <b class="on">ACTIVE</b></div></div></div><div class="micro">Концептуальный макет интерфейса — показатели демонстрационные.</div></div>
+</div>
+<section id="why" class="why"><div class="wrap"><div class="section-head"><div class="eyebrow">Why Turner</div><h2>НЕ ПРОСТО КЛИЕНТ.<br><span class="grad">ТВОЯ ЭКОСИСТЕМА.</span></h2><p>Мы делаем акцент на настройке, удобстве и цельном пользовательском опыте.</p></div><div class="grid">
+<div class="card"><div class="ico">⌘</div><h3>Полный контроль</h3><p>Индивидуальные бинды, избранное, профили и управление модулями.</p></div>
+<div class="card"><div class="ico">✦</div><h3>Твой визуальный стиль</h3><p>Темы, цвета, собственные изображения, шрифты и оформление меню.</p></div>
+<div class="card"><div class="ico">▦</div><h3>Персональный HUD</h3><p>Перемещай элементы, меняй размер, прозрачность и расположение.</p></div>
+<div class="card"><div class="ico">◈</div><h3>Единая система</h3><p>Клиент, сайт, личный кабинет и TURNER LICENSE SYSTEM.</p></div>
+<div class="card"><div class="ico">⚙</div><h3>Гибкие настройки</h3><p>Сохраняй конфигурации и переключайся между своими профилями.</p></div>
+<div class="card"><div class="ico">↗</div><h3>Развитие проекта</h3><p>Новые возможности и улучшения будут добавляться по мере разработки.</p></div>
+</div></div></section>
+<section id="features"><div class="wrap"><div class="section-head"><div class="eyebrow">Feature catalog</div><h2>ВСЁ НУЖНОЕ — <span class="grad">В ОДНОМ МЕСТЕ.</span></h2><p>Выбери категорию, чтобы посмотреть планируемые возможности TURNER CLIENT.</p></div>
+<div class="feature-layout"><div class="tabs" id="tabs"></div><div class="feature-panel"><div class="eyebrow" id="catEyebrow">HUD</div><h2 id="catTitle">HUD & Interface</h2><div class="feature-list" id="featureList"></div><div class="note">Каталог отражает план проекта. Не все перечисленные функции уже реализованы. Функции автоматизации должны использовать только разрешённые сервером способы взаимодействия.</div></div></div>
+</div></section>
+<section class="why"><div class="wrap"><div class="section-head"><div class="eyebrow">Built around you</div><h2>НАСТРАИВАЙ. <span class="grad">СОХРАНЯЙ. ИГРАЙ.</span></h2><p>Визуальный редактор, персональные профили и удобные инструменты управления.</p></div><div class="grid">
+<div class="card"><h3>HUD Editor</h3><p>Перемещение, масштаб, цвет, прозрачность и сохранение расположения элементов.</p></div>
+<div class="card"><h3>Theme Studio</h3><p>RGB-цвета, фоны из собственных изображений, шрифты и анимации интерфейса.</p></div>
+<div class="card"><h3>Keybind Manager</h3><p>Отдельная клавиша для каждого поддерживаемого модуля.</p></div>
+<div class="card"><h3>Config Manager</h3><p>Профили, импорт, экспорт и резервные копии настроек.</p></div>
+<div class="card"><h3>Performance Tools</h3><p>Настройки графики и визуальных эффектов с понятными пресетами.</p></div>
+<div class="card"><h3>License Portal</h3><p>Управление лицензией и устройствами через личный кабинет после подключения сервера.</p></div>
+</div></div></section>
+<section id="licenses"><div class="wrap"><div class="section-head"><div class="eyebrow">Official access</div><h2>ВЫБЕРИ СВОЮ <span class="grad">ЛИЦЕНЗИЮ.</span></h2><p>Четыре варианта доступа. Цены будут опубликованы после настройки оплаты.</p></div><div class="grid">
+<div class="card price"><div class="eyebrow">STARTER</div><h3>30 DAYS</h3><div class="amount">30 дней</div><small>Краткосрочный доступ</small><ul><li>Лицензия на 30 дней</li><li>Активация через систему ключей</li></ul><button class="btn ghost" onclick="choose('30 DAYS')">Выбрать</button></div>
+<div class="card price popular"><span class="ribbon">POPULAR</span><div class="eyebrow">STANDARD</div><h3>90 DAYS</h3><div class="amount">90 дней</div><small>Долгосрочный доступ</small><ul><li>Лицензия на 90 дней</li><li>Активация через систему ключей</li></ul><button class="btn" onclick="choose('90 DAYS')">Выбрать</button></div>
+<div class="card price"><div class="eyebrow">EXTENDED</div><h3>180 DAYS</h3><div class="amount">180 дней</div><small>Продлённый доступ</small><ul><li>Лицензия на 180 дней</li><li>Активация через систему ключей</li></ul><button class="btn ghost" onclick="choose('180 DAYS')">Выбрать</button></div>
+<div class="card price"><div class="eyebrow">ULTIMATE</div><h3>LIFETIME</h3><div class="amount">Lifetime</div><small>Пожизненная лицензия</small><ul><li>Пожизненный доступ</li><li>Активация через систему ключей</li></ul><button class="btn ghost" onclick="choose('LIFETIME')">Выбрать</button></div>
+</div><p class="note">Покупка, оплата и выпуск ключей пока не подключены. Не вводи платёжные данные на этой демонстрационной странице.</p></div></section>
+<section id="faq" class="why"><div class="wrap"><div class="section-head"><div class="eyebrow">Support</div><h2>ЧАСТЫЕ <span class="grad">ВОПРОСЫ.</span></h2></div><div class="faq">
+<details><summary>Какие лицензии доступны?</summary><p>30 дней, 90 дней, 180 дней и Lifetime.</p></details>
+<details><summary>Как активировать ключ?</summary><p>Планируется активация через TURNER LICENSE SYSTEM и личный кабинет.</p></details>
+<details><summary>Все функции уже готовы?</summary><p>Нет. Сайт показывает направление проекта и список планов. Реализованные функции будут отмечены отдельно.</p></details>
+<details><summary>Где скачать клиент?</summary><p>Загрузка появится после подготовки стабильной сборки и подключения личного кабинета.</p></details>
+<details><summary>Можно ли настроить меню?</summary><p>В планах — настройка цветов, размеров, шрифтов, фона, анимаций и профилей.</p></details>
+<details><summary>Работает ли оплата?</summary><p>Нет, в этой версии это только демонстрация дизайна. Платёжная система ещё не подключена.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><b style="color:white;letter-spacing:.12em">TURNER <span style="color:#c084fc">CLIENT</span></b><div>PLAY YOUR WAY. OWN YOUR STYLE.</div></div><div>© 2026 TURNER CLIENT · CONCEPT PREVIEW</div><div><a href="#top">Наверх ↑</a></div></div></footer>
+<div class="modal" id="modal"><div class="dialog"><button class="close" onclick="closeModal()">×</button><div class="eyebrow">TURNER ACCOUNT</div><h2 id="modalTitle">Вход в аккаунт</h2><div style="display:flex;gap:8px;margin-bottom:12px"><button class="btn ghost" onclick="setMode('login')">Вход</button><button class="btn ghost" onclick="setMode('register')">Регистрация</button></div><input placeholder="Email" type="email"><input placeholder="Пароль" type="password"><button class="btn" style="width:100%;margin-top:10px" onclick="notify('Демо-режим: авторизация ещё не подключена.')">Продолжить</button><p class="note">Это визуальный прототип. Не вводи настоящие пароли — данные никуда не отправляются.</p></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const catalog={
+"HUD":["Watermark","ArrayList","FPS Display","Ping Display","CPS Counter","Keystrokes","Armor HUD","Coordinates","Waypoints","Custom Crosshair","Target HUD","Status Effects HUD","Potion Timer","Totem Counter","Inventory HUD","FPS Graph","HUD Editor"],
+"VISUALS":["FullBright","NameTags (видимые цели)","Tracers (видимые объекты)","ESP для разрешённых объектов","Item ESP","Mob ESP","Chest Preview","Block Overlay","Motion Blur","Custom Particles","Hit Color","Damage Indicators","Fog Control","Weather Visuals","Time Changer","Custom Sky","Camera Effects","Cape Visual","China Hat (cosmetic)","Halo","Wings","Crown","Mask","Horns","Backpack Cosmetic","Pet Cosmetic","Cosmetics Preview"],
+"MOVEMENT":["Sprint","Step","NoSlow","Elytra Helper","Gui Move","Direction HUD","Speed Display","Inventory Move"],
+"PLAYER":["Coordinates","Zoom","Status Effects","Auto Leave","Session Stats"],
+"INVENTORY":["Auto Armor","Auto Refill","Auto Potion","Auto Eat","Totem Counter","Inventory HUD","Item Search","Shulker Preview","AutoLoot"],
+"SERVER HELPER":["Quick Item Binds","Item Selector","Cooldown HUD","Inventory Slot Settings","Notifications","Radial Selector"],
+"ECONOMY":["Auto Buy (разрешённые способы)","Auto Sell (разрешённые способы)","Per-item Price Settings","Purchase History","Market Notifications"],
+"OPTIMIZATION":["FPS Boost","Particle Optimization","GUI Animation Optimization","Blur Management","HUD Rendering Optimization","Performance Presets","FPS & Memory Monitor"],
+"SYSTEM & SETTINGS":["Crash Recovery","Config Backup","Update Checker","Module Favorites","Keybind Manager","Config Manager","Profiles","Theme Editor","Custom Image Background","Font Selector","Menu Animation Settings","Import / Export Configs"]
+};
+const tabs=document.getElementById('tabs'),list=document.getElementById('featureList');
+function showCat(name){document.getElementById('catEyebrow').textContent=name;document.getElementById('catTitle').textContent=name==='HUD'?'HUD & Interface':name[0]+name.slice(1).toLowerCase();list.innerHTML=catalog[name].map(x=>`<div class="feature-item">${x}</div>`).join('');document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.textContent===name))}
+Object.keys(catalog).forEach((name,i)=>{let b=document.createElement('button');b.className='tab'+(!i?' active':'');b.textContent=name;b.onclick=()=>showCat(name);tabs.appendChild(b)});showCat('HUD');
+function openModal(mode){document.getElementById('modal').classList.add('show');setMode(mode)}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+function setMode(mode){document.getElementById('modalTitle').textContent=mode==='register'?'Создание аккаунта':'Вход в аккаунт'}
+function notify(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000)}
+function choose(plan){notify('Выбрана лицензия '+plan+'. Покупка пока не подключена.')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+</script>
+</body></html>
